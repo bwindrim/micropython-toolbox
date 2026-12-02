@@ -539,6 +539,8 @@ class Board:
             return boards.RASPBERRY_PI_PICO_2_W
         if "Raspberry Pi Pico 2" in board_id:
             return boards.RASPBERRY_PI_PICO_2
+        if "Pimoroni Explorer with RP2350" in board_id:
+            return boards.RASPBERRY_PI_PICO_2
         if "Raspberry Pi Pico W" in board_id:
             return boards.RASPBERRY_PI_PICO_W
         if "Raspberry Pi Pico" in board_id:

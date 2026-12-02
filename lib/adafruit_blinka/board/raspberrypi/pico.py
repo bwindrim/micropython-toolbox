@@ -42,3 +42,5 @@ A1 = GP27
 A2 = GP28
 A3 = pin.GP29
 VOLTAGE_MONITOR = pin.GP29
+SDA = pin.GP20
+SCL = pin.GP21
